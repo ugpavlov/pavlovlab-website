@@ -1,0 +1,161 @@
+/* Pavlov Lab website. Colors and type are set once in :root below. */
+
+@font-face{font-family:"Schibsted Grotesk";font-style:normal;font-weight:400 900;font-display:swap;src:url("../fonts/schibsted-grotesk-latin-ext-wght-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Schibsted Grotesk";font-style:normal;font-weight:400 900;font-display:swap;src:url("../fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Schibsted Grotesk";font-style:italic;font-weight:400 900;font-display:swap;src:url("../fonts/schibsted-grotesk-latin-ext-wght-italic.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Schibsted Grotesk";font-style:italic;font-weight:400 900;font-display:swap;src:url("../fonts/schibsted-grotesk-latin-wght-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  color-scheme:light;
+  --green:#1E6B52;      /* UAB green: hero, buttons, accents */
+  --forest:#0F2D23;     /* headings, dark bands, footer */
+  --ink:#2A3832;        /* body text */
+  --text:#3C4A44;       /* paragraphs */
+  --muted:#5B6863;      /* secondary text */
+  --rule:#DDE3E0;
+  --stone:#F3F5F3;      /* light band */
+  --on-green:#EAF2EE;
+  --on-green-soft:#D6E6DF;
+  --on-forest:#D3E2DB;
+  --font:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 var(--font);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{margin:0;color:var(--forest);text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:clamp(20px,2.8vw,40px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-64px;z-index:10;padding:10px 14px;border-radius:4px;background:#fff;color:var(--forest);font-weight:600}
+.skip:focus{top:12px}
+
+/* Header */
+.site-header{background:#fff;border-bottom:1px solid var(--rule)}
+.site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 40px;padding-block:14px}
+.brand{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:48px;text-decoration:none}
+.brand b{font-size:21px;line-height:1.15;font-weight:750;letter-spacing:-.01em;color:var(--forest)}
+.brand span{font-size:13px;line-height:1.3;color:var(--muted)}
+.nav{display:flex;flex-wrap:wrap;gap:0 28px;font-size:15px;font-weight:500}
+.nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--forest);text-decoration:none}
+.nav a:hover,.nav a[aria-current=page]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+
+/* Green opening band */
+.hero{background:var(--green);color:#fff}
+.hero .wrap{display:flex;flex-direction:column;gap:22px;padding-block:88px 96px}
+.hero h1{max-width:11em;color:#fff;font-size:clamp(36px,4.2vw,56px);line-height:1.06;font-weight:700;letter-spacing:-.022em}
+.hero.small .wrap{gap:14px;padding-block:60px 64px}
+.hero.small h1{max-width:none;font-size:clamp(34px,3.6vw,48px)}
+.kicker{font-size:16px;line-height:1.4;color:var(--on-green-soft)}
+.lead{max-width:30em;font-size:19px;line-height:1.55;color:var(--on-green)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1.5px solid transparent;border-radius:4px;font-size:16px;font-weight:600;text-decoration:none}
+.btn:hover{filter:brightness(.93)}
+.btn-light{background:#fff;color:var(--forest)}
+.btn-ghost{border-color:#B9D3C7;color:#fff}
+.btn-ghost:hover{filter:none;box-shadow:inset 0 0 0 1px currentColor}
+.btn-green{background:var(--green);color:#fff}
+
+/* Sections */
+.section{padding-block:96px 104px}
+.section h2,.band h2{font-size:36px;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.intro{max-width:38em;margin:14px 0 44px;font-size:18px;line-height:1.55;color:var(--text)}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:40px}
+.theme{padding-top:20px;border-top:2px solid var(--green)}
+.theme h3{margin-bottom:10px;font-size:21px;line-height:1.25;font-weight:650}
+.theme p{color:var(--text)}
+.note{margin-top:48px;padding-top:22px;border-top:1px solid var(--rule)}
+.note p{max-width:60em;color:var(--muted)}
+
+/* Long text */
+.prose{max-width:40em}
+.prose p{font-size:19px;line-height:1.65;color:var(--text)}
+.prose p+p{margin-top:1.1em}
+
+/* Home: the opening statement and links to each page */
+.hero h1.statement{max-width:17em;font-size:clamp(32px,3.6vw,48px);line-height:1.1}
+.hero .lead.long{max-width:38em;font-size:18px;line-height:1.6}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:40px}
+.door{display:flex;flex-direction:column;gap:10px;padding-top:20px;border-top:2px solid var(--green);color:var(--text);text-decoration:none}
+.section .door h2{font-size:22px;line-height:1.25;font-weight:650;letter-spacing:0}
+.door:hover h2{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+
+/* Join page */
+.join-page{max-width:760px;display:flex;flex-direction:column;gap:22px}
+.join-page .topics{font-size:17px}
+.join-page > p:first-child{font-size:19px;line-height:1.6;color:var(--text)}
+.section .sub{margin-bottom:24px;font-size:26px;line-height:1.2}
+
+/* #EEGManyLabs band: brand green, so it stands apart from the dark footer */
+.band{background:var(--green);color:#fff}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:flex-start;gap:36px 72px;padding-block:88px}
+.band h2{color:#fff}
+.band-main{flex:3 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.band-main p{max-width:34em;font-size:18px;color:var(--on-green)}
+.band-side{flex:2 1 320px;min-width:0;padding-top:20px;border-top:1px solid rgba(255,255,255,.35);color:var(--on-green-soft)}
+.band-side a{color:#fff}
+.band-side{font-size:15px;line-height:1.55}
+.band-side h3{margin-bottom:8px;color:#fff;font-size:15px;font-weight:600;letter-spacing:0}
+.ref-group+.ref-group{margin-top:28px}
+.refs{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px}
+.on-dark{color:#fff}
+
+/* Publications */
+.list-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 40px;margin-bottom:24px}
+.list-head a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.pubs{margin:0;padding:0;list-style:none;border-top:1px solid var(--forest)}
+.pub{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 40px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.pub-body{flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:5px}
+.pub-title{color:var(--forest);font-size:18px;line-height:1.4;font-weight:600;text-decoration:none}
+.pub-title:hover{text-decoration:underline}
+.pub-meta{color:var(--muted);font-size:15px;line-height:1.5}
+.pub-meta strong{color:var(--ink);font-weight:650;white-space:nowrap}
+.pub-links{display:flex;gap:18px;font-size:14px;font-weight:500}
+.pub-links a{display:inline-flex;align-items:center;min-height:44px}
+.years{display:flex;flex-wrap:wrap;gap:0 22px;margin:0 0 8px;padding:0;list-style:none;font-size:16px;font-weight:600}
+.years a{display:inline-flex;align-items:center;min-height:44px}
+.count{color:var(--muted);font-size:15px}
+.section .year{margin:56px 0 14px;font-size:26px;line-height:1.2}
+
+/* People and joining */
+.stone{background:var(--stone)}
+.duo{display:flex;flex-wrap:wrap;gap:64px 80px}
+.people{flex:3 1 520px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.join{flex:2 1 380px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.join > p{font-size:17px;color:var(--text)}
+.person{display:flex;flex-wrap:wrap;align-items:flex-start;gap:24px 32px}
+.person img{width:200px;border-radius:4px;background:#DCE3DF}
+.person.large img{width:260px}
+.person-body{flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.person-body h2,.person-body h3{font-size:24px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.person.large .person-body h2{font-size:30px}
+.role{color:var(--green);font-weight:600}
+.bio{max-width:38em;margin-top:6px;color:var(--text)}
+.links{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:2px;font-size:15px;font-weight:600}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.topics{margin:0;padding:0;list-style:none;color:var(--ink)}
+.topics li{padding:12px 0;border-top:1px solid #D3DAD6}
+.topics li:last-child{border-bottom:1px solid #D3DAD6}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:8px}
+.contact span{color:var(--muted);font-size:15px}
+
+/* Footer */
+.site-footer{background:var(--forest);color:#C9D9D1;font-size:15px}
+.site-footer .wrap{display:flex;flex-direction:column;gap:40px;padding-block:64px 28px}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px 64px}
+.foot-about{flex:1 1 300px;max-width:380px;display:flex;flex-direction:column;gap:10px}
+.foot-about b{color:#fff;font-size:20px;line-height:1.2}
+.foot-cols{display:flex;flex-wrap:wrap;gap:32px 72px}
+.foot-col{display:flex;flex-direction:column;line-height:1.5}
+.foot-col h2{margin-bottom:4px;color:#fff;font-size:15px;font-weight:600}
+.site-footer a{display:inline-flex;align-items:center;min-height:44px;color:#C9D9D1}
+.foot-col.menu a{text-decoration:none}
+.foot-col.menu a:hover{text-decoration:underline}
+.foot-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-top:14px;border-top:1px solid #2E4B40;font-size:14px}
+.foot-bottom span{display:flex;flex-wrap:wrap;gap:0 22px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
