@@ -103,6 +103,12 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .ref-group+.ref-group{margin-top:28px}
 .refs{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px}
 .on-dark{color:#fff}
+/* Light version of the band, for when it follows the green opening block */
+.band.light{background:var(--stone);color:var(--ink)}
+.band.light h2,.band.light .band-side h3{color:var(--forest)}
+.band.light .band-main p{color:var(--text)}
+.band.light .band-side{border-top-color:var(--rule);color:var(--muted)}
+.band.light .band-side a{color:var(--green)}
 
 /* Publications */
 .list-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 40px;margin-bottom:24px}

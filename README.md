@@ -4,13 +4,14 @@ A static website for GitHub Pages. There is no build step: the HTML files are th
 
 ## Files
 
-- `index.html`: home page
-- `research.html`: research, including #EEGManyLabs
+- `index.html`: home page, with the lab's research and #EEGManyLabs
 - `publications.html`: all publications, grouped by year, with a link to Google Scholar
 - `people.html`: lab members
 - `join.html`: information for prospective graduate students
 - `404.html`: shown for addresses that don't exist
 - `about.html`: forwards the old Google Sites address `/about` to the home page
+- `research.html`: forwards the former research page to the home page
+- `CNAME`: the site's address, www.pavlovlab.org; GitHub created it, keep it
 - `css/site.css`: all styles; colors are set once at the top
 - `fonts/`: the Schibsted Grotesk typeface, served from the site itself (license in `fonts/OFL.txt`)
 - `images/yuri-pavlov.jpg`: portrait
@@ -43,4 +44,4 @@ DNS changes can take up to a day to reach everyone.
 - **Add a lab member:** in `people.html`, copy the `<div class="person large"> … </div>` block and change the photo, name, role and text. Put the photo in `images/`.
 - **Change colors:** edit the values at the top of `css/site.css`.
 
-Upload the changed files to the repository (or edit them on github.com); the live site updates within a few minutes.
+Commit and push the changed files from your local copy of the repository (for example with GitHub Desktop), or edit them on github.com; the live site updates within a few minutes.
